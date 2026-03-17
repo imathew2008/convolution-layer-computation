@@ -9,59 +9,57 @@ object Rebuilt2026FieldZones {
     // =========================
     const val UNKNOWN = 0
 
-    const val BLUE_ZONE = 1
+    const val BLUE_ZONE    = 1
     const val NEUTRAL_ZONE = 2
-    const val RED_ZONE = 3
+    const val RED_ZONE     = 3
 
-    const val BLUE_HUB_LEFT = 10
+    const val BLUE_HUB_LEFT   = 10
     const val BLUE_HUB_CENTER = 11
-    const val BLUE_HUB_RIGHT = 12
+    const val BLUE_HUB_RIGHT  = 12
 
-    const val RED_HUB_LEFT = 13
+    const val RED_HUB_LEFT   = 13
     const val RED_HUB_CENTER = 14
-    const val RED_HUB_RIGHT = 15
+    const val RED_HUB_RIGHT  = 15
 
-    const val BLUE_TRENCH_LEFT = 20
+    const val BLUE_TRENCH_LEFT   = 20
     const val BLUE_TRENCH_CENTER = 21
-    const val BLUE_TRENCH_RIGHT = 22
+    const val BLUE_TRENCH_RIGHT  = 22
 
-    const val RED_TRENCH_LEFT = 23
+    const val RED_TRENCH_LEFT   = 23
     const val RED_TRENCH_CENTER = 24
-    const val RED_TRENCH_RIGHT = 25
+    const val RED_TRENCH_RIGHT  = 25
 
-    const val BLUE_BUMP_TOP_LEFT = 30
+    const val BLUE_BUMP_TOP_LEFT   = 30
     const val BLUE_BUMP_TOP_CENTER = 31
-    const val BLUE_BUMP_TOP_RIGHT = 32
+    const val BLUE_BUMP_TOP_RIGHT  = 32
 
-    const val BLUE_BUMP_BOTTOM_LEFT = 33
+    const val BLUE_BUMP_BOTTOM_LEFT   = 33
     const val BLUE_BUMP_BOTTOM_CENTER = 34
-    const val BLUE_BUMP_BOTTOM_RIGHT = 35
+    const val BLUE_BUMP_BOTTOM_RIGHT  = 35
 
-    const val RED_BUMP_TOP_LEFT = 36
+    const val RED_BUMP_TOP_LEFT   = 36
     const val RED_BUMP_TOP_CENTER = 37
-    const val RED_BUMP_TOP_RIGHT = 38
+    const val RED_BUMP_TOP_RIGHT  = 38
 
-    const val RED_BUMP_BOTTOM_LEFT = 39
+    const val RED_BUMP_BOTTOM_LEFT   = 39
     const val RED_BUMP_BOTTOM_CENTER = 40
-    const val RED_BUMP_BOTTOM_RIGHT = 41
+    const val RED_BUMP_BOTTOM_RIGHT  = 41
 
     const val BLUE_OUTPOST = 50
-    const val RED_OUTPOST = 51
+    const val RED_OUTPOST  = 51
 
     const val BLUE_TOWER = 60
-    const val RED_TOWER = 61
+    const val RED_TOWER  = 61
 
     const val BLUE_DEPOT = 70
-    const val RED_DEPOT = 71
+    const val RED_DEPOT  = 71
 
     // =========================
     // Field dimensions (welded perimeter)
     // Sheet 3
     // =========================
-    const val FIELD_WIDTH_IN = 651.22
+    const val FIELD_WIDTH_IN  = 651.22
     const val FIELD_HEIGHT_IN = 317.69
-    const val FIELD_CENTER_X = 325.61
-    const val FIELD_CENTER_Y = 158.84
 
     // =========================
     // Grid resolution
@@ -72,8 +70,8 @@ object Rebuilt2026FieldZones {
     // Background semantic zones
     // Tunable design choice
     // =========================
-    const val BLUE_NEUTRAL_X = 217.0
-    const val NEUTRAL_RED_X = 434.0
+    const val BLUE_NEUTRAL_X = 182.11
+    const val NEUTRAL_RED_X  = 469.11
 
     // =========================
     // Hub dimensions
@@ -82,7 +80,7 @@ object Rebuilt2026FieldZones {
     // =========================
     const val HUB_CENTER_WIDTH = 58.41
     const val HUB_TOTAL_HEIGHT = 120.36
-    const val HUB_SIDE_BAND = 18.0
+    const val HUB_SIDE_BAND    = 18.0
 
     const val BLUE_HUB_CENTER_X = 182.11
     const val BLUE_HUB_CENTER_Y = 158.84
@@ -98,12 +96,12 @@ object Rebuilt2026FieldZones {
     // =========================
     const val TRENCH_CENTER_WIDTH = 50.34
     const val TRENCH_TOTAL_HEIGHT = 73.00
-    const val TRENCH_SIDE_BAND = 12.0
+    const val TRENCH_SIDE_BAND    = 12.0
 
     const val BLUE_TRENCH_X = (183.59 + 180.64) / 2.0
     const val RED_TRENCH_X = (467.64 + 470.59) / 2.0
 
-    const val TRENCH_TOP_Y = 25.37
+    const val TRENCH_TOP_Y    = 25.37
     const val TRENCH_BOTTOM_Y = 292.31
 
     // =========================
@@ -114,45 +112,44 @@ object Rebuilt2026FieldZones {
     // =========================
     const val BUMP_CENTER_WIDTH = 47.00
     const val BUMP_TOTAL_HEIGHT = 44.40
-    const val BUMP_SIDE_BAND = 12.0
+    const val BUMP_SIDE_BAND    = 12.0
 
     // Put bumps in the same vertical stack as trench/hub
     const val BLUE_BUMP_X = BLUE_TRENCH_X
-    const val RED_BUMP_X = RED_TRENCH_X
+    const val RED_BUMP_X  = RED_TRENCH_X
 
     // Use actual edges, not centers
-    const val HUB_TOP_EDGE = BLUE_HUB_CENTER_Y - HUB_TOTAL_HEIGHT / 2.0
+    const val HUB_TOP_EDGE    = BLUE_HUB_CENTER_Y - HUB_TOTAL_HEIGHT / 2.0
     const val HUB_BOTTOM_EDGE = BLUE_HUB_CENTER_Y + HUB_TOTAL_HEIGHT / 2.0
 
     const val TOP_TRENCH_BOTTOM_EDGE = TRENCH_TOP_Y + TRENCH_TOTAL_HEIGHT / 2.0
     const val BOTTOM_TRENCH_TOP_EDGE = TRENCH_BOTTOM_Y - TRENCH_TOTAL_HEIGHT / 2.0
 
     // Center each bump in the gap
-    const val BLUE_BUMP_TOP_Y = (TOP_TRENCH_BOTTOM_EDGE + HUB_TOP_EDGE) / 2.0
+    const val BLUE_BUMP_TOP_Y    = (TOP_TRENCH_BOTTOM_EDGE + HUB_TOP_EDGE) / 2.0
     const val BLUE_BUMP_BOTTOM_Y = (HUB_BOTTOM_EDGE + BOTTOM_TRENCH_TOP_EDGE) / 2.0
 
-    const val RED_BUMP_TOP_Y = BLUE_BUMP_TOP_Y
+    const val RED_BUMP_TOP_Y    = BLUE_BUMP_TOP_Y
     const val RED_BUMP_BOTTOM_Y = BLUE_BUMP_BOTTOM_Y
 
     // =========================
     // Outposts
-    // Sheet 11 coordinates place blue at low-left and red at high-right
     // =========================
-    const val OUTPOST_WIDTH_X = 32.0
+    const val OUTPOST_WIDTH_X  = 32.0
     const val OUTPOST_HEIGHT_Y = 28.13
 
-    const val BLUE_OUTPOST_CENTER_X = OUTPOST_WIDTH_X / 2.0
+    // Blue on LEFT wall
+    const val RED_OUTPOST_CENTER_X = OUTPOST_WIDTH_X / 2.0
     const val BLUE_OUTPOST_CENTER_Y = OUTPOST_HEIGHT_Y / 2.0
 
-    const val RED_OUTPOST_CENTER_X = FIELD_WIDTH_IN - OUTPOST_WIDTH_X / 2.0
-    const val RED_OUTPOST_CENTER_Y = FIELD_HEIGHT_IN - OUTPOST_HEIGHT_Y / 2.0
+    // Red mirrored to RIGHT wall
+    const val BLUE_OUTPOST_CENTER_X = FIELD_WIDTH_IN - OUTPOST_WIDTH_X / 2.0
+    const val RED_OUTPOST_CENTER_Y = FIELD_HEIGHT_IN - BLUE_OUTPOST_CENTER_Y
 
     // =========================
     // Towers
-    // Exact footprint not clearly established from the pages inspected,
-    // so keep these tunable placeholders anchored near tag positions.
     // =========================
-    const val TOWER_WIDTH_X = 24.0
+    const val TOWER_WIDTH_X  = 24.0
     const val TOWER_HEIGHT_Y = 36.0
 
     const val BLUE_TOWER_CENTER_X = 12.0
@@ -163,17 +160,17 @@ object Rebuilt2026FieldZones {
 
     // =========================
     // Depots
-    // Tunable placeholders
     // =========================
-    const val DEPOT_WIDTH_X = 36.0
+    const val DEPOT_WIDTH_X  = 36.0
     const val DEPOT_HEIGHT_Y = 36.0
 
-    // Flush to alliance wall, offset from corner like the drawing
-    const val BLUE_DEPOT_CENTER_X = DEPOT_WIDTH_X / 2.0
+    // Blue on LEFT wall
+    const val RED_DEPOT_CENTER_X = DEPOT_WIDTH_X / 2.0
     const val BLUE_DEPOT_CENTER_Y = FIELD_HEIGHT_IN - 49.84
 
-    const val RED_DEPOT_CENTER_X = FIELD_WIDTH_IN - DEPOT_WIDTH_X / 2.0
-    const val RED_DEPOT_CENTER_Y = 49.84
+    // Red mirrored to RIGHT wall
+    const val BLUE_DEPOT_CENTER_X = FIELD_WIDTH_IN - DEPOT_WIDTH_X / 2.0
+    const val RED_DEPOT_CENTER_Y = FIELD_HEIGHT_IN - BLUE_DEPOT_CENTER_Y
 
     data class IntGrid(
         val width: Int,
@@ -197,6 +194,28 @@ object Rebuilt2026FieldZones {
 
         fun cellY(worldY: Double): Int =
             (worldY / cellSizeIn).toInt().coerceIn(0, height - 1)
+
+        override fun equals(other: Any?): Boolean {
+            if (this === other) return true
+            if (javaClass != other?.javaClass) return false
+
+            other as IntGrid
+
+            if (width != other.width)            return false
+            if (height != other.height)          return false
+            if (cellSizeIn != other.cellSizeIn)  return false
+            if (!data.contentEquals(other.data)) return false
+
+            return true
+        }
+
+        override fun hashCode(): Int {
+            var result = width
+            result = 31 * result + height
+            result = 31 * result + cellSizeIn.hashCode()
+            result = 31 * result + data.contentHashCode()
+            return result
+        }
     }
 
     data class Rect(
@@ -214,9 +233,9 @@ object Rebuilt2026FieldZones {
     // Public API
     // =========================
     fun buildRawFieldGrid(cellSizeIn: Double = CELL_SIZE_IN): IntGrid {
-        val width = (FIELD_WIDTH_IN / cellSizeIn).roundToInt()
+        val width  = (FIELD_WIDTH_IN / cellSizeIn).roundToInt()
         val height = (FIELD_HEIGHT_IN / cellSizeIn).roundToInt()
-        val grid = IntGrid(width, height, cellSizeIn)
+        val grid   = IntGrid(width, height, cellSizeIn)
 
         paintBaseZones(grid)
         paintHubs(grid)
@@ -270,108 +289,53 @@ object Rebuilt2026FieldZones {
         return output
     }
 
-    fun zoneAt(grid: IntGrid, xIn: Double, yIn: Double): Int {
-        return grid.get(grid.cellX(xIn), grid.cellY(yIn))
-    }
-
-    fun zoneName(id: Int): String = when (id) {
-        UNKNOWN -> "UNKNOWN"
-
-        BLUE_ZONE -> "BLUE_ZONE"
-        NEUTRAL_ZONE -> "NEUTRAL_ZONE"
-        RED_ZONE -> "RED_ZONE"
-
-        BLUE_HUB_LEFT -> "BLUE_HUB_LEFT"
-        BLUE_HUB_CENTER -> "BLUE_HUB_CENTER"
-        BLUE_HUB_RIGHT -> "BLUE_HUB_RIGHT"
-
-        RED_HUB_LEFT -> "RED_HUB_LEFT"
-        RED_HUB_CENTER -> "RED_HUB_CENTER"
-        RED_HUB_RIGHT -> "RED_HUB_RIGHT"
-
-        BLUE_TRENCH_LEFT -> "BLUE_TRENCH_LEFT"
-        BLUE_TRENCH_CENTER -> "BLUE_TRENCH_CENTER"
-        BLUE_TRENCH_RIGHT -> "BLUE_TRENCH_RIGHT"
-
-        RED_TRENCH_LEFT -> "RED_TRENCH_LEFT"
-        RED_TRENCH_CENTER -> "RED_TRENCH_CENTER"
-        RED_TRENCH_RIGHT -> "RED_TRENCH_RIGHT"
-
-        BLUE_BUMP_TOP_LEFT -> "BLUE_BUMP_TOP_LEFT"
-        BLUE_BUMP_TOP_CENTER -> "BLUE_BUMP_TOP_CENTER"
-        BLUE_BUMP_TOP_RIGHT -> "BLUE_BUMP_TOP_RIGHT"
-
-        BLUE_BUMP_BOTTOM_LEFT -> "BLUE_BUMP_BOTTOM_LEFT"
-        BLUE_BUMP_BOTTOM_CENTER -> "BLUE_BUMP_BOTTOM_CENTER"
-        BLUE_BUMP_BOTTOM_RIGHT -> "BLUE_BUMP_BOTTOM_RIGHT"
-
-        RED_BUMP_TOP_LEFT -> "RED_BUMP_TOP_LEFT"
-        RED_BUMP_TOP_CENTER -> "RED_BUMP_TOP_CENTER"
-        RED_BUMP_TOP_RIGHT -> "RED_BUMP_TOP_RIGHT"
-
-        RED_BUMP_BOTTOM_LEFT -> "RED_BUMP_BOTTOM_LEFT"
-        RED_BUMP_BOTTOM_CENTER -> "RED_BUMP_BOTTOM_CENTER"
-        RED_BUMP_BOTTOM_RIGHT -> "RED_BUMP_BOTTOM_RIGHT"
-
-        BLUE_OUTPOST -> "BLUE_OUTPOST"
-        RED_OUTPOST -> "RED_OUTPOST"
-
-        BLUE_TOWER -> "BLUE_TOWER"
-        RED_TOWER -> "RED_TOWER"
-
-        BLUE_DEPOT -> "BLUE_DEPOT"
-        RED_DEPOT -> "RED_DEPOT"
-
-        else -> "ZONE_$id"
-    }
-
     fun zoneColor(id: Int): String = when (id) {
         UNKNOWN -> "#000000"
 
-        BLUE_ZONE -> "#2f6fff"
+        BLUE_ZONE ->    "#2f6fff"
         NEUTRAL_ZONE -> "#909090"
-        RED_ZONE -> "#ff4a4a"
+        RED_ZONE ->     "#ff4a4a"
 
-        BLUE_HUB_LEFT -> "#93b7ff"
+        BLUE_HUB_LEFT ->   "#93b7ff"
         BLUE_HUB_CENTER -> "#3c8dff"
-        BLUE_HUB_RIGHT -> "#1d4ed8"
+        BLUE_HUB_RIGHT ->  "#1d4ed8"
 
-        RED_HUB_LEFT -> "#fca5a5"
+        RED_HUB_LEFT ->   "#fca5a5"
         RED_HUB_CENTER -> "#ef4444"
-        RED_HUB_RIGHT -> "#b91c1c"
+        RED_HUB_RIGHT ->  "#b91c1c"
 
-        BLUE_TRENCH_LEFT -> "#bcd3ff"
+        BLUE_TRENCH_LEFT ->   "#bcd3ff"
         BLUE_TRENCH_CENTER -> "#60a5fa"
-        BLUE_TRENCH_RIGHT -> "#2563eb"
+        BLUE_TRENCH_RIGHT ->  "#2563eb"
 
-        RED_TRENCH_LEFT -> "#fecaca"
+        RED_TRENCH_LEFT ->   "#fecaca"
         RED_TRENCH_CENTER -> "#f87171"
-        RED_TRENCH_RIGHT -> "#dc2626"
+        RED_TRENCH_RIGHT ->  "#dc2626"
 
-        BLUE_BUMP_TOP_LEFT -> "#c7d2fe"
+        BLUE_BUMP_TOP_LEFT ->   "#c7d2fe"
         BLUE_BUMP_TOP_CENTER -> "#818cf8"
-        BLUE_BUMP_TOP_RIGHT -> "#4f46e5"
+        BLUE_BUMP_TOP_RIGHT ->  "#4f46e5"
 
-        BLUE_BUMP_BOTTOM_LEFT -> "#a5b4fc"
+        BLUE_BUMP_BOTTOM_LEFT ->   "#a5b4fc"
         BLUE_BUMP_BOTTOM_CENTER -> "#6366f1"
-        BLUE_BUMP_BOTTOM_RIGHT -> "#4338ca"
+        BLUE_BUMP_BOTTOM_RIGHT ->  "#4338ca"
 
-        RED_BUMP_TOP_LEFT -> "#fbcfe8"
+        RED_BUMP_TOP_LEFT ->   "#fbcfe8"
         RED_BUMP_TOP_CENTER -> "#ec4899"
-        RED_BUMP_TOP_RIGHT -> "#be185d"
+        RED_BUMP_TOP_RIGHT ->  "#be185d"
 
-        RED_BUMP_BOTTOM_LEFT -> "#f9a8d4"
+        RED_BUMP_BOTTOM_LEFT ->   "#f9a8d4"
         RED_BUMP_BOTTOM_CENTER -> "#db2777"
-        RED_BUMP_BOTTOM_RIGHT -> "#9d174d"
+        RED_BUMP_BOTTOM_RIGHT ->  "#9d174d"
 
-        BLUE_OUTPOST -> "#06b6d4"
-        RED_OUTPOST -> "#f97316"
+        RED_OUTPOST -> "#06b6d4"
+        BLUE_OUTPOST ->  "#f97316"
 
         BLUE_TOWER -> "#14b8a6"
-        RED_TOWER -> "#fb7185"
+        RED_TOWER ->  "#fb7185"
 
-        BLUE_DEPOT -> "#22c55e"
-        RED_DEPOT -> "#eab308"
+        RED_DEPOT -> "#22c55e"
+        BLUE_DEPOT ->  "#eab308"
 
         else -> "#ffffff"
     }
@@ -383,14 +347,15 @@ object Rebuilt2026FieldZones {
         drawGridLines: Boolean = false,
         title: String = "Field Zone Grid"
     ) {
-        val svgWidth = FIELD_WIDTH_IN * pxPerInch
+        val svgWidth  = FIELD_WIDTH_IN * pxPerInch
         val svgHeight = FIELD_HEIGHT_IN * pxPerInch
-        val cellPx = grid.cellSizeIn * pxPerInch
+        val cellPx    = grid.cellSizeIn * pxPerInch
 
         val sb = StringBuilder()
         sb.appendLine("""<?xml version="1.0" encoding="UTF-8"?>""")
         sb.appendLine(
-            """<svg xmlns="http://www.w3.org/2000/svg" width="$svgWidth" height="$svgHeight" viewBox="0 0 $svgWidth $svgHeight">"""
+            """<svg xmlns="http://www.w3.org/2000/svg" width="$svgWidth" height="$svgHeight" viewBox="0 0
+                |$svgWidth $svgHeight">""".trimMargin()
         )
         sb.appendLine("""  <title>${escapeXml(title)}</title>""")
         sb.appendLine("""  <rect x="0" y="0" width="$svgWidth" height="$svgHeight" fill="#111111"/>""")
@@ -403,7 +368,8 @@ object Rebuilt2026FieldZones {
 
                 if (drawGridLines) {
                     sb.appendLine(
-                        """  <rect x="$px" y="$py" width="$cellPx" height="$cellPx" fill="$fill" stroke="#00000022" stroke-width="0.25"/>"""
+                        """  <rect x="$px" y="$py" width="$cellPx" height="$cellPx" fill="$fill"
+                            |stroke="#00000022" stroke-width="0.25"/>""".trimMargin()
                     )
                 } else {
                     sb.appendLine(
@@ -464,126 +430,126 @@ object Rebuilt2026FieldZones {
     private fun paintHubs(grid: IntGrid) {
         paintThreeBandVertical(
             grid = grid,
-            centerX = BLUE_HUB_CENTER_X,
-            centerY = BLUE_HUB_CENTER_Y,
-            centerWidth = HUB_CENTER_WIDTH,
-            totalHeight = HUB_TOTAL_HEIGHT,
+            centerX =       BLUE_HUB_CENTER_X,
+            centerY =       BLUE_HUB_CENTER_Y,
+            centerWidth =   HUB_CENTER_WIDTH,
+            totalHeight =   HUB_TOTAL_HEIGHT,
             sideBandWidth = HUB_SIDE_BAND,
-            leftZone = BLUE_HUB_LEFT,
-            centerZone = BLUE_HUB_CENTER,
-            rightZone = BLUE_HUB_RIGHT
+            leftZone =      BLUE_HUB_LEFT,
+            centerZone =    BLUE_HUB_CENTER,
+            rightZone =     BLUE_HUB_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = RED_HUB_CENTER_X,
-            centerY = RED_HUB_CENTER_Y,
-            centerWidth = HUB_CENTER_WIDTH,
-            totalHeight = HUB_TOTAL_HEIGHT,
+            centerX =       RED_HUB_CENTER_X,
+            centerY =       RED_HUB_CENTER_Y,
+            centerWidth =   HUB_CENTER_WIDTH,
+            totalHeight =   HUB_TOTAL_HEIGHT,
             sideBandWidth = HUB_SIDE_BAND,
-            leftZone = RED_HUB_LEFT,
-            centerZone = RED_HUB_CENTER,
-            rightZone = RED_HUB_RIGHT
+            leftZone =      RED_HUB_LEFT,
+            centerZone =    RED_HUB_CENTER,
+            rightZone =     RED_HUB_RIGHT
         )
     }
 
     private fun paintTrenches(grid: IntGrid) {
         paintThreeBandVertical(
             grid = grid,
-            centerX = BLUE_TRENCH_X,
-            centerY = TRENCH_TOP_Y,
-            centerWidth = TRENCH_CENTER_WIDTH,
-            totalHeight = TRENCH_TOTAL_HEIGHT,
+            centerX =       BLUE_TRENCH_X,
+            centerY =       TRENCH_TOP_Y,
+            centerWidth =   TRENCH_CENTER_WIDTH,
+            totalHeight =   TRENCH_TOTAL_HEIGHT,
             sideBandWidth = TRENCH_SIDE_BAND,
-            leftZone = BLUE_TRENCH_LEFT,
-            centerZone = BLUE_TRENCH_CENTER,
-            rightZone = BLUE_TRENCH_RIGHT
+            leftZone =      BLUE_TRENCH_LEFT,
+            centerZone =    BLUE_TRENCH_CENTER,
+            rightZone =     BLUE_TRENCH_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = BLUE_TRENCH_X,
-            centerY = TRENCH_BOTTOM_Y,
-            centerWidth = TRENCH_CENTER_WIDTH,
-            totalHeight = TRENCH_TOTAL_HEIGHT,
+            centerX =       BLUE_TRENCH_X,
+            centerY =       TRENCH_BOTTOM_Y,
+            centerWidth =   TRENCH_CENTER_WIDTH,
+            totalHeight =   TRENCH_TOTAL_HEIGHT,
             sideBandWidth = TRENCH_SIDE_BAND,
-            leftZone = BLUE_TRENCH_LEFT,
-            centerZone = BLUE_TRENCH_CENTER,
-            rightZone = BLUE_TRENCH_RIGHT
+            leftZone =      BLUE_TRENCH_LEFT,
+            centerZone =    BLUE_TRENCH_CENTER,
+            rightZone =     BLUE_TRENCH_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = RED_TRENCH_X,
-            centerY = TRENCH_TOP_Y,
-            centerWidth = TRENCH_CENTER_WIDTH,
-            totalHeight = TRENCH_TOTAL_HEIGHT,
+            centerX =       RED_TRENCH_X,
+            centerY =       TRENCH_TOP_Y,
+            centerWidth =   TRENCH_CENTER_WIDTH,
+            totalHeight =   TRENCH_TOTAL_HEIGHT,
             sideBandWidth = TRENCH_SIDE_BAND,
-            leftZone = RED_TRENCH_LEFT,
-            centerZone = RED_TRENCH_CENTER,
-            rightZone = RED_TRENCH_RIGHT
+            leftZone =      RED_TRENCH_LEFT,
+            centerZone =    RED_TRENCH_CENTER,
+            rightZone =     RED_TRENCH_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = RED_TRENCH_X,
-            centerY = TRENCH_BOTTOM_Y,
-            centerWidth = TRENCH_CENTER_WIDTH,
-            totalHeight = TRENCH_TOTAL_HEIGHT,
+            centerX =       RED_TRENCH_X,
+            centerY =       TRENCH_BOTTOM_Y,
+            centerWidth =   TRENCH_CENTER_WIDTH,
+            totalHeight =   TRENCH_TOTAL_HEIGHT,
             sideBandWidth = TRENCH_SIDE_BAND,
-            leftZone = RED_TRENCH_LEFT,
-            centerZone = RED_TRENCH_CENTER,
-            rightZone = RED_TRENCH_RIGHT
+            leftZone =      RED_TRENCH_LEFT,
+            centerZone =    RED_TRENCH_CENTER,
+            rightZone =     RED_TRENCH_RIGHT
         )
     }
 
     private fun paintBumps(grid: IntGrid) {
         paintThreeBandVertical(
             grid = grid,
-            centerX = BLUE_BUMP_X,
-            centerY = BLUE_BUMP_TOP_Y,
-            centerWidth = BUMP_CENTER_WIDTH,
-            totalHeight = BUMP_TOTAL_HEIGHT,
+            centerX =       BLUE_BUMP_X,
+            centerY =       BLUE_BUMP_TOP_Y,
+            centerWidth =   BUMP_CENTER_WIDTH,
+            totalHeight =   BUMP_TOTAL_HEIGHT,
             sideBandWidth = BUMP_SIDE_BAND,
-            leftZone = BLUE_BUMP_TOP_LEFT,
-            centerZone = BLUE_BUMP_TOP_CENTER,
-            rightZone = BLUE_BUMP_TOP_RIGHT
+            leftZone =      BLUE_BUMP_TOP_LEFT,
+            centerZone =    BLUE_BUMP_TOP_CENTER,
+            rightZone =     BLUE_BUMP_TOP_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = BLUE_BUMP_X,
-            centerY = BLUE_BUMP_BOTTOM_Y,
-            centerWidth = BUMP_CENTER_WIDTH,
-            totalHeight = BUMP_TOTAL_HEIGHT,
+            centerX =       BLUE_BUMP_X,
+            centerY =       BLUE_BUMP_BOTTOM_Y,
+            centerWidth =   BUMP_CENTER_WIDTH,
+            totalHeight =   BUMP_TOTAL_HEIGHT,
             sideBandWidth = BUMP_SIDE_BAND,
-            leftZone = BLUE_BUMP_BOTTOM_LEFT,
-            centerZone = BLUE_BUMP_BOTTOM_CENTER,
-            rightZone = BLUE_BUMP_BOTTOM_RIGHT
+            leftZone =      BLUE_BUMP_BOTTOM_LEFT,
+            centerZone =    BLUE_BUMP_BOTTOM_CENTER,
+            rightZone =     BLUE_BUMP_BOTTOM_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = RED_BUMP_X,
-            centerY = RED_BUMP_TOP_Y,
-            centerWidth = BUMP_CENTER_WIDTH,
-            totalHeight = BUMP_TOTAL_HEIGHT,
+            centerX =       RED_BUMP_X,
+            centerY =       RED_BUMP_TOP_Y,
+            centerWidth =   BUMP_CENTER_WIDTH,
+            totalHeight =   BUMP_TOTAL_HEIGHT,
             sideBandWidth = BUMP_SIDE_BAND,
-            leftZone = RED_BUMP_TOP_LEFT,
-            centerZone = RED_BUMP_TOP_CENTER,
-            rightZone = RED_BUMP_TOP_RIGHT
+            leftZone =      RED_BUMP_TOP_LEFT,
+            centerZone =    RED_BUMP_TOP_CENTER,
+            rightZone =     RED_BUMP_TOP_RIGHT
         )
 
         paintThreeBandVertical(
             grid = grid,
-            centerX = RED_BUMP_X,
-            centerY = RED_BUMP_BOTTOM_Y,
-            centerWidth = BUMP_CENTER_WIDTH,
-            totalHeight = BUMP_TOTAL_HEIGHT,
+            centerX =       RED_BUMP_X,
+            centerY =       RED_BUMP_BOTTOM_Y,
+            centerWidth =   BUMP_CENTER_WIDTH,
+            totalHeight =   BUMP_TOTAL_HEIGHT,
             sideBandWidth = BUMP_SIDE_BAND,
-            leftZone = RED_BUMP_BOTTOM_LEFT,
-            centerZone = RED_BUMP_BOTTOM_CENTER,
-            rightZone = RED_BUMP_BOTTOM_RIGHT
+            leftZone =      RED_BUMP_BOTTOM_LEFT,
+            centerZone =    RED_BUMP_BOTTOM_CENTER,
+            rightZone =     RED_BUMP_BOTTOM_RIGHT
         )
     }
 
